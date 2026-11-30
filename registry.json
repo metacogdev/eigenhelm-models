@@ -3,15 +3,39 @@
   "models": [
     {
       "name": "general-polyglot-v1",
-      "description": "multi model (36 components, 1594 files)",
+      "description": "multi model (36 components, 1795 files)",
       "language": "multi",
       "corpus_class": "C",
       "n_components": 36,
-      "n_training_files": 1594,
-      "download_url": "https://github.com/metacogdev/eigenhelm-models/releases/download/general-polyglot-v1-v1.0.0/general-polyglot-v1.npz",
-      "sha256": "d753c32444c363e6e5066648eb01118a88b4f3f971ba845685b82eb6b923c49e",
-      "size_bytes": 331796,
+      "n_training_files": 1795,
+      "download_url": "https://github.com/metacogdev/eigenhelm-models/releases/download/general-polyglot-v1-v1.1.0/general-polyglot-v1.npz",
+      "sha256": "80a69a3452c96f941870ab5f31370acfe55d7b214bced2773c165509e23c1e3f",
+      "size_bytes": 313750,
+      "version": "1.1.0"
+    },
+    {
+      "name": "lang-ruby",
+      "description": "ruby model (23 components, 186 files)",
+      "language": "ruby",
+      "corpus_class": "A",
+      "n_components": 23,
+      "n_training_files": 186,
+      "download_url": "https://github.com/metacogdev/eigenhelm-models/releases/download/lang-ruby-v1.0.0/lang-ruby.npz",
+      "sha256": "dc0e30501dd9be7799c0f2212736d90e2ca38797f955e7c8fb1b4f98adddfa7a",
+      "size_bytes": 65599,
       "version": "1.0.0"
+    },
+    {
+      "name": "lang-typescript",
+      "description": "typescript model (30 components, 479 files)",
+      "language": "typescript",
+      "corpus_class": "A",
+      "n_components": 30,
+      "n_training_files": 479,
+      "download_url": "https://github.com/metacogdev/eigenhelm-models/releases/download/lang-typescript-v1.1.0/lang-typescript.npz",
+      "sha256": "bc3528233045d9c54e48a7fd59bf361ced9153fa88b4c6911376d0747f5ed198",
+      "size_bytes": 229038,
+      "version": "1.1.0"
     }
   ]
 }
